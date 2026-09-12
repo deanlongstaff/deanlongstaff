@@ -40,5 +40,5 @@
 
 ### Personal Links
 [![Personal Website](https://img.shields.io/badge/My%20Personal%20Website-006CFF?logo=safari&logoColor=fff)](https://deanlongstaff.com)
-[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/in/dean-longstaff-934023126/)
+[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/in/deanlongstaff/)
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/deanlongstaff)
