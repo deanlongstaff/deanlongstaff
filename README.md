@@ -1,7 +1,5 @@
 <img src="https://raw.githubusercontent.com/deanlongstaff/deanlongstaff/main/bartSimpson.gif" style="vertical-align: top;" />
 
-I build Home Assistant integrations, PowerShell modules, and small AI agent tools.
-
 ###  Languages
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff)](https://www.typescriptlang.org/)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=000)](https://javascript.info/)
@@ -42,5 +40,3 @@ I build Home Assistant integrations, PowerShell modules, and small AI agent tool
 [![X](https://img.shields.io/badge/X-000000?logo=x&logoColor=fff)](https://x.com/DeanLongstaff3)
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/in/deanlongstaff/)
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/deanlongstaff)
-
-Views my own.
